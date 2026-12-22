@@ -6,7 +6,9 @@
 
 <h2 align="center">Skills</h2>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,git,github" alt="Python, Git, GitHub" />
+  <a href="https://github.com/mrsubbu27?tab=repositories">
+    <img src="https://skillicons.dev/icons?i=py,git,github" alt="Python, Git, GitHub" />
+  </a>
 </p>
 
 <h2 align="center">GitHub Stats</h2>
