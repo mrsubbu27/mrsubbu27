@@ -18,4 +18,7 @@
 </p>
 
 <h2 align="center">Connect</h2>
-<p align="center"><a href="https://github.com/mrsubbu27">GitHub</a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/konatham-rao">LinkedIn</a> |
+  <a href="https://github.com/mrsubbu27">GitHub</a>
+</p>
