@@ -13,7 +13,7 @@
 
 <h2 align="center">GitHub Stats</h2>
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=mrsubbu27&show_icons=true&theme=dark&custom_title=My%20GitHub%20Stats" alt="GitHub stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=mrsubbu27&show_icons=true&theme=dark&hide_rank=true&custom_title=My%20GitHub%20Stats" alt="GitHub stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mrsubbu27&layout=compact&theme=dark" alt="Top languages" />
 </p>
 
