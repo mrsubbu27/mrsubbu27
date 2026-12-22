@@ -1,15 +1,31 @@
-<h1 align="center">Hi, I'm Venkat 👋</h1>
-<p align="center"><b>Final Year Information Technology Student</b></p>
+<h1 align="center">Hi, I'm Subbu 👋</h1>
+<p align="center"><b>Final Year B.Tech IT Student | AI Enthusiast</b></p>
 
 <h2 align="center">About Me</h2>
-<p align="center">I enjoy building projects and I'm currently improving my coding and problem-solving skills.</p>
+<p align="center">
+  I'm <b>Konatham Venkata Subrahmanyeswara Rao</b>, studying Information Technology at Dhanekula Institute of Engineering and Technology (CGPA: 8.4).<br />
+  I'm interested in Artificial Intelligence, problem-solving and building practical technology solutions.
+</p>
+
+<h2 align="center">Currently Learning</h2>
+<p align="center">Data Analysis, Generative AI, LLMs and Agentic AI at Calibo AI Academy</p>
 
 <h2 align="center">Skills</h2>
 <p align="center">
   <a href="https://github.com/mrsubbu27?tab=repositories">
-    <img src="https://skillicons.dev/icons?i=py,git,github" alt="Python, Git, GitHub" />
+    <img src="https://skillicons.dev/icons?i=py,java,mysql,git,github" alt="Python, Java, MySQL, Git, GitHub" />
   </a>
+  <br />Basic Machine Learning
 </p>
+
+<h2 align="center">Final Year Project</h2>
+<p align="center">
+  <b>Sonic Presence</b> (in progress)<br />
+  A proxy-resistant classroom attendance system using near-ultrasonic sound and Android smartphones.
+</p>
+
+<h2 align="center">Achievement</h2>
+<p align="center">🏆 First Prize, Manthan Mini Hackathon (October edition) with Team Velocity Vectors</p>
 
 <h2 align="center">GitHub Stats</h2>
 <p align="center">
