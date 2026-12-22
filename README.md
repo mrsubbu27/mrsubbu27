@@ -1,16 +1,14 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Venkat 👋</h1>
+<p align="center"><b>Final Year Information Technology Student</b></p>
 
-<!--
-**mrsubbu27/mrsubbu27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">About Me</h2>
+<p align="center">I enjoy building projects and I'm currently improving my coding and problem-solving skills.</p>
 
-Here are some ideas to get you started:
+<h2 align="center">GitHub Stats</h2>
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=mrsubbu27&show_icons=true&theme=dark" alt="GitHub stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mrsubbu27&layout=compact&theme=dark" alt="Top languages" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2 align="center">Connect</h2>
+<p align="center"><a href="https://github.com/mrsubbu27">GitHub</a></p>
