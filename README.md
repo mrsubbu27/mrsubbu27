@@ -20,5 +20,6 @@
 <h2 align="center">Connect</h2>
 <p align="center">
   <a href="https://www.linkedin.com/in/konatham-rao">LinkedIn</a> |
+  <a href="mailto:konathamsubbuyadav@gmail.com">Email</a> |
   <a href="https://github.com/mrsubbu27">GitHub</a>
 </p>
